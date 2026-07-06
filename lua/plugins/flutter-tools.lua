@@ -29,9 +29,6 @@ return {
           open_cmd = "tabedit",
         },
         lsp = {
-          color = {
-            enabled = false,
-          },
           settings = {
             showTodos = true,
             completeFunctionCalls = false,
