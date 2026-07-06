@@ -21,8 +21,8 @@ return {
     opts = {
       workspaces = {
         {
-          name = "vault",
-          path = vim.fn.expand("~") .. "/Library/Mobile Documents/iCloud~md~obsidian/Documents",
+          name = "work",
+          path = vim.fn.expand("~") .. "/Repos/obsidian/work",
         },
       },
       ui = {
