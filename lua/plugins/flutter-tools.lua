@@ -1,7 +1,17 @@
 return {
   {
     "nvim-flutter/flutter-tools.nvim",
-    lazy = false,
+    event = { "BufReadPre *.dart", "BufNewFile *.dart" },
+    cmd = {
+      "FlutterRun",
+      "FlutterReload",
+      "FlutterRestart",
+      "FlutterQuit",
+      "FlutterDevices",
+      "FlutterEmulators",
+      "FlutterOutline",
+      "FlutterDevLog",
+    },
     dependencies = {
       "nvim-lua/plenary.nvim",
       "stevearc/dressing.nvim",
